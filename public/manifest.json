@@ -1,0 +1,13 @@
+{
+	"manifest_version": 3,
+	"name": "Umr Soati - Vaqtni his qilish paneli",
+	"version": "1.0.0",
+	"description": "Yangi tabda yoshing, umr foizing va qolgan vaqtingni sokin, aniq va o'zbekcha ko'rsatadigan panel",
+	"permissions": ["storage"],
+	"chrome_url_overrides": {
+		"newtab": "index.html"
+	},
+	"action": {
+		"default_title": "Umr Soati - Vaqtni his qil"
+	}
+}
